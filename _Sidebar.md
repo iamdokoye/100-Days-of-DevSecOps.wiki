@@ -2,6 +2,7 @@
 
 - [🏠 Home](Home)
 - [📅 100 Days of DevOps + DevSecOps](Home)
-- [💻 Development](https://github.com/<YourUsername>/<YourNextWikiRepo>/wiki) <!-- Placeholder for future content -->
+- [DevOps Only](Devops Only)
+- [💻 Development](https://github.com/iamdokoye/<YourNextWikiRepo>/wiki) <!-- Placeholder for future content -->
 - [📝 About Me](About-Me)
 - [📂 Resources](Resources)
