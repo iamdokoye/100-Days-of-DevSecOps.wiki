@@ -2,7 +2,9 @@
 
 Welcome to my **100 Days of DevOps + DevSecOps Challenge**!  
 For the next 20 weeks, I’ll be sharing my daily progress here and on [LinkedIn](#) & [X (Twitter)](#).  
-I’ll be learning **DevOps** fundamentals while layering in **DevSecOps** practices for securing the software delivery lifecycle.  
+I’ll be learning **DevOps** fundamentals while layering in **DevSecOps** practices for securing the software delivery lifecycle.
+
+If you're interested in only DevOps, click [here](DevOps-Only).
 
 ---
 
