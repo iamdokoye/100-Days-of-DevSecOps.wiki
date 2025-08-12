@@ -1,16 +1,8 @@
 # 🛡️ 100 Days of DevOps + DevSecOps Challenge
 
-Welcome to my **100 Days of DevOps + DevSecOps Challenge**!  
-For the next 20 weeks, I’ll be sharing my daily progress here and on [LinkedIn](#) & [X (Twitter)](#).  
-I’ll be learning **DevOps** fundamentals while layering in **DevSecOps** practices for securing the software delivery lifecycle.
+Welcome to my **100 Days of DevSecOps Challenge**!
 
-If you're interested in only DevOps, click [here](DevOps-Only).
-
----
-
-## 📢 Disclaimer
-Some lessons in this challenge are **strictly DevSecOps-focused** and may not be essential if your goal is purely DevOps.  
-These topics are marked *(DevSecOps)* in the outline.
+**Objective:** Learn and apply DevSecOps principles over 100 weekdays (Mon–Fri) with a hands-on, project-based approach. Each week covers a core concept, ending with a mini-project to consolidate learning.
 
 ---
 
@@ -18,175 +10,218 @@ These topics are marked *(DevSecOps)* in the outline.
 
 | Week | Focus Area |
 |------|------------|
-| [Week 1](#week-1--foundations--cicd-basics)  | Foundations & CI/CD Basics |
-| [Week 2](#week-2--securing-cicd-pipelines)  | Securing CI/CD Pipelines *(DevSecOps)* |
-| [Week 3](#week-3--git--version-control-best-practices)  | Git & Version Control Best Practices |
-| [Week 4](#week-4--infrastructure-as-code-iac-basics)  | Infrastructure as Code (IaC) Basics |
-| [Week 5](#week-5--advanced-iac--policy-as-code)  | Advanced IaC & Policy as Code *(DevSecOps)* |
-| [Week 6](#week-6--containers--docker-basics)  | Containers & Docker Basics |
-| [Week 7](#week-7--container-orchestration-with-kubernetes)  | Kubernetes Basics |
-| [Week 8](#week-8--kubernetes-workflows--hardening)  | Kubernetes Workflows & Hardening *(DevSecOps)* |
-| [Week 9](#week-9--networking--load-balancing)  | Networking & Load Balancing |
-| [Week 10](#week-10--cloud-platforms-aws-focus)  | Cloud Platforms (AWS) |
-| [Week 11](#week-11--cloud-security)  | Cloud Security *(DevSecOps)* |
-| [Week 12](#week-12--monitoring--observability)  | Monitoring & Observability |
-| [Week 13](#week-13--cicd-advanced-workflows)  | Advanced CI/CD Workflows |
-| [Week 14](#week-14--gitops)  | GitOps |
-| [Week 15](#week-15--static--dynamic-analysis)  | Static & Dynamic Analysis *(DevSecOps)* |
-| [Week 16](#week-16--vulnerability-management)  | Vulnerability Management *(DevSecOps)* |
-| [Week 17](#week-17--compliance--governance)  | Compliance & Governance *(DevSecOps)* |
-| [Week 18](#week-18--incident-response)  | Incident Response *(DevSecOps)* |
-| [Week 19](#week-19--threat-modeling--attack-surface-reduction)  | Threat Modeling *(DevSecOps)* |
-| [Week 20](#week-20--supply-chain-security--final-wrap-up)  | Supply Chain Security *(DevSecOps)* |
+| [Week 1](#week-1--devsecops-foundations)  | DevSecOps Foundations |
+| [Week 2](#week-2--cicd-security)  |  CI/CD Security |
+| [Week 3](#week-3--infrastructure-as-code-security)  | Infrastructure as Code (Iac) Security |
+| [Week 4](#week-4--container-security)  | Container Security |
+| [Week 5](#week-5--kubernetes-security)  | Kubernetes Security |
+| [Week 6](#week-6--supply-chain-security)  | Supply Chain Security |
+| [Week 7](#week-7--static-application-security-testing)  | Static Application Security Testing (SAST) |
+| [Week 8](#week-8--dynamic-application-security-testing)  | Dynamic Application Security Testing (DAST) |
+| [Week 9](#week-9--dependency-artifact-security)  | Dependency & Artifact Security |
+| [Week 10](#week-10--advanced-cicd-security)  | Advanced CI/CD Security |
+| [Week 11](#week-11--cloud-security-basics)  | Cloud Security Basics |
+| [Week 12](#week-12--cloud-security-advanced)  | Cloud Security Advanced |
+| [Week 13](#week-13--threat-modeling)  | Threat Modeling |
+| [Week 14](#week-14--incident-response-in-devsecops)  | Incident Response in DevSecOps |
+| [Week 15](#week-17--compliance--governance)  | Compliance & Governance |
+| [Week 16](#week-16--api-security)  | API Security |
+| [Week 17](#week-17--secrets-management)  | Secrets Management |
+| [Week 18](#week-18--advanced-monitoring-detection)  | Advanced Monitoring & Detection |
+| [Week 19](#week-19--advanced-container-k8s-security)  | Advanced Container & K8s Security |
+| [Week 20](#week-20--capstone-week)  | Capstone Week |
 
 ---
 
 ## 📂 Detailed Breakdown
 
-### Week 1 – Foundations & CI/CD Basics
-- **Mon**: What is DevOps & DevSecOps — similarities & differences  
-- **Tue**: Setting up your first CI/CD pipeline (GitHub Actions / GitLab CI)  
-- **Wed**: Environment variables & secret handling (basic)  
-- **Thu**: Adding tests to pipelines (unit & integration)  
-- **Fri**: 🚧 *Mini Project*: Deploy a basic app using CI/CD  
+### **Week 1 – DevSecOps Foundations**
+- Day 1: What is DevSecOps?  
+- Day 2: DevOps vs DevSecOps  
+- Day 3: Security integration in CI/CD pipelines  
+- Day 4: Common DevSecOps tools overview  
+- Day 5: 🚧 Mini Project – Secure a sample CI/CD pipeline
 
-### Week 2 – Securing CI/CD Pipelines
-- **Mon**: Secure pipeline architecture *(DevSecOps)*  
-- **Tue**: Secret scanning tools (Gitleaks, TruffleHog) *(DevSecOps)*  
-- **Wed**: Role-based permissions in CI/CD tools *(DevSecOps)*  
-- **Thu**: Vulnerability scanning in pipelines *(DevSecOps)*  
-- **Fri**: 🚧 *Mini Project*: Harden the CI/CD pipeline from Week 1  
+---
 
-### Week 3 – Git & Version Control Best Practices
-- **Mon**: Git branching strategies (Git Flow, trunk-based)  
-- **Tue**: Commit message conventions & changelogs  
-- **Wed**: Code review workflows in teams  
-- **Thu**: Protecting branches & signed commits *(DevSecOps)*  
-- **Fri**: 🚧 *Mini Project*: Secure collaborative Git repo setup  
+### **Week 2 – CI/CD Security**
+- Day 6: Secure code checkout & validation  
+- Day 7: Secrets management in pipelines  
+- Day 8: Dependency scanning  
+- Day 9: Pipeline access control  
+- Day 10: 🚧 Mini Project – Harden an existing CI/CD workflow
 
-### Week 4 – Infrastructure as Code (IaC) Basics
-- **Mon**: Terraform basics – creating resources  
-- **Tue**: Organizing Terraform projects (modules, workspaces)  
-- **Wed**: IaC version control best practices  
-- **Thu**: Scanning IaC for security flaws (tfsec, checkov) *(DevSecOps)*  
-- **Fri**: 🚧 *Mini Project*: Deploy & secure a small cloud environment  
+---
 
-### Week 5 – Advanced IaC & Policy as Code
-- **Mon**: Automating Terraform deployments in CI/CD  
-- **Tue**: Remote state management & locking  
-- **Wed**: Reusable modules & templates  
-- **Thu**: Policy as Code with Sentinel & OPA *(DevSecOps)*  
-- **Fri**: 🚧 *Mini Project*: Terraform project with enforced security policies  
+### **Week 3 – Infrastructure as Code Security**
+- Day 11: Risks in IaC  
+- Day 12: Scanning IaC templates  
+- Day 13: Security baselines in Terraform  
+- Day 14: Integrating IaC scanning into pipelines  
+- Day 15: 🚧 Mini Project – Deploy secure cloud infra with Terraform
 
-### Week 6 – Containers & Docker Basics
-- **Mon**: Docker architecture & commands  
-- **Tue**: Writing efficient Dockerfiles  
-- **Wed**: Multi-stage builds & reducing image size  
-- **Thu**: Scanning & signing images (Trivy, Cosign) *(DevSecOps)*  
-- **Fri**: 🚧 *Mini Project*: Build & secure a containerized app  
+---
 
-### Week 7 – Container Orchestration with Kubernetes
-- **Mon**: Kubernetes architecture & core components  
-- **Tue**: Deploying applications on Kubernetes  
-- **Wed**: Kubernetes networking basics  
-- **Thu**: RBAC & network policies for security *(DevSecOps)*  
-- **Fri**: 🚧 *Mini Project*: Deploy & secure a Kubernetes workload  
+### **Week 4 – Container Security**
+- Day 16: Docker image scanning  
+- Day 17: Minimizing container attack surface  
+- Day 18: Implementing Docker security best practices  
+- Day 19: Automating container security checks  
+- Day 20: 🚧 Mini Project – Build a hardened Docker image
 
-### Week 8 – Kubernetes Workflows & Hardening
-- **Mon**: Scaling & self-healing workloads  
-- **Tue**: ConfigMaps & Secrets management  
-- **Wed**: Security Contexts & Pod Security Admission *(DevSecOps)*  
-- **Thu**: Auditing & logging in Kubernetes *(DevSecOps)*  
-- **Fri**: 🚧 *Mini Project*: Harden a multi-service K8s deployment  
+---
 
-### Week 9 – Networking & Load Balancing
-- **Mon**: Networking basics for DevOps engineers  
-- **Tue**: Load balancing with NGINX & HAProxy  
-- **Wed**: Ingress controllers in Kubernetes  
-- **Thu**: Securing ingress with TLS & cert-manager *(DevSecOps)*  
-- **Fri**: 🚧 *Mini Project*: Secure ingress setup in K8s  
+### **Week 5 – Kubernetes Security**
+- Day 21: RBAC in Kubernetes  
+- Day 22: Securing API server access  
+- Day 23: Network policies in Kubernetes  
+- Day 24: Pod security standards  
+- Day 25: 🚧 Mini Project – Secure a K8s cluster
 
-### Week 10 – Cloud Platforms (AWS Focus)
-- **Mon**: AWS core services (EC2, S3, IAM, RDS)  
-- **Tue**: Deploying workloads to AWS  
-- **Wed**: Automating AWS deployments with CLI & SDKs  
-- **Thu**: AWS IAM security best practices *(DevSecOps)*  
-- **Fri**: 🚧 *Mini Project*: Deploy & secure an AWS app stack  
+---
 
-### Week 11 – Cloud Security
-- **Mon**: Shared Responsibility Model  
-- **Tue**: Identity & Access Management (IAM) in depth *(DevSecOps)*  
-- **Wed**: Encryption in transit & at rest *(DevSecOps)*  
-- **Thu**: Cloud security monitoring tools *(DevSecOps)*  
-- **Fri**: 🚧 *Mini Project*: Harden AWS environment with security controls  
+### **Week 6 – Supply Chain Security**
+- Day 26: Understanding supply chain attacks  
+- Day 27: Software Bill of Materials (SBOM)  
+- Day 28: Code signing & verification  
+- Day 29: Integrating SBOM in pipelines  
+- Day 30: 🚧 Mini Project – Add supply chain security to CI/CD
 
-### Week 12 – Monitoring & Observability
-- **Mon**: Introduction to logging & metrics  
-- **Tue**: Prometheus & Grafana basics  
-- **Wed**: Centralized logging with ELK/EFK stack  
-- **Thu**: Security alerting with Falco *(DevSecOps)*  
-- **Fri**: 🚧 *Mini Project*: Build a monitoring & alerting stack  
+---
 
-### Week 13 – CI/CD Advanced Workflows
-- **Mon**: Multi-environment deployments  
-- **Tue**: Blue/green & canary deployments  
-- **Wed**: Rollback strategies  
-- **Thu**: Pipeline compliance checks *(DevSecOps)*  
-- **Fri**: 🚧 *Mini Project*: Deploy with a blue/green strategy & security gates  
+### **Week 7 – Static Application Security Testing (SAST)**
+- Day 31: Introduction to SAST  
+- Day 32: Setting up SAST tools (SonarQube, etc.)  
+- Day 33: Automating SAST in pipelines  
+- Day 34: Reviewing SAST reports  
+- Day 35: 🚧 Mini Project – Implement SAST in a project
 
-### Week 14 – GitOps
-- **Mon**: GitOps principles & workflow  
-- **Tue**: ArgoCD basics  
-- **Wed**: Flux basics  
-- **Thu**: Adding policy checks to GitOps *(DevSecOps)*  
-- **Fri**: 🚧 *Mini Project*: Secure GitOps deployment pipeline  
+---
 
-### Week 15 – Static & Dynamic Analysis
-- **Mon**: SAST & DAST basics *(DevSecOps)*  
-- **Tue**: Using Semgrep/SonarQube for SAST *(DevSecOps)*  
-- **Wed**: DAST with OWASP ZAP *(DevSecOps)*  
-- **Thu**: Automating scans in CI/CD *(DevSecOps)*  
-- **Fri**: 🚧 *Mini Project*: Scan & secure a web app  
+### **Week 8 – Dynamic Application Security Testing (DAST)**
+- Day 36: What is DAST?  
+- Day 37: Setting up OWASP ZAP  
+- Day 38: Automating DAST scans  
+- Day 39: Validating DAST results  
+- Day 40: 🚧 Mini Project – Add DAST to CI/CD workflow
 
-### Week 16 – Vulnerability Management
-- **Mon**: CVEs, CVSS & severity scoring *(DevSecOps)*  
-- **Tue**: Dependency scanning (Snyk, Dependabot) *(DevSecOps)*  
-- **Wed**: SBOMs with Syft/Grype *(DevSecOps)*  
-- **Thu**: Patch management automation *(DevSecOps)*  
-- **Fri**: 🚧 *Mini Project*: Automated vulnerability scanning pipeline  
+---
 
-### Week 17 – Compliance & Governance
-- **Mon**: Compliance in DevOps & DevSecOps *(DevSecOps)*  
-- **Tue**: CIS Benchmarks & NIST frameworks *(DevSecOps)*  
-- **Wed**: Compliance scanning with kube-bench/OpenSCAP *(DevSecOps)*  
-- **Thu**: Automating compliance reports *(DevSecOps)*  
-- **Fri**: 🚧 *Mini Project*: CIS hardening for cloud & K8s  
+### **Week 9 – Dependency & Artifact Security**
+- Day 41: Vulnerability databases & CVEs  
+- Day 42: Automated dependency updates  
+- Day 43: Securing artifact repositories  
+- Day 44: Blocking vulnerable dependencies in CI/CD  
+- Day 45: 🚧 Mini Project – Dependency security enforcement
 
-### Week 18 – Incident Response
-- **Mon**: Incident response lifecycle *(DevSecOps)*  
-- **Tue**: Log collection & preservation *(DevSecOps)*  
-- **Wed**: Root cause analysis *(DevSecOps)*  
-- **Thu**: Writing incident playbooks *(DevSecOps)*  
-- **Fri**: 🚧 *Mini Project*: Simulate & respond to a security incident  
+---
 
-### Week 19 – Threat Modeling & Attack Surface Reduction
-- **Mon**: What is threat modeling? *(DevSecOps)*  
-- **Tue**: STRIDE & DREAD frameworks *(DevSecOps)*  
-- **Wed**: Reducing attack surface in apps & infra *(DevSecOps)*  
-- **Thu**: Documenting threats & mitigations *(DevSecOps)*  
-- **Fri**: 🚧 *Mini Project*: Threat model a cloud-native app  
+### **Week 10 – Advanced CI/CD Security**
+- Day 46: Identity & access in pipelines  
+- Day 47: Ephemeral build agents  
+- Day 48: Zero trust CI/CD  
+- Day 49: Pipeline forensics & logging  
+- Day 50: 🚧 Mini Project – Build a zero-trust CI/CD pipeline
 
-### Week 20 – Supply Chain Security & Final Wrap-Up
-- **Mon**: Supply chain security overview *(DevSecOps)*  
-- **Tue**: Build provenance & SLSA framework *(DevSecOps)*  
-- **Wed**: Signed artifacts & verification *(DevSecOps)*  
-- **Thu**: Final knowledge review & portfolio building  
-- **Fri**: 🎉 *Final Project*: Fully automated, secure CI/CD + GitOps pipeline  
+---
+
+### **Week 11 – Cloud Security Basics**
+- Day 51: Cloud shared responsibility model  
+- Day 52: Securing cloud IAM  
+- Day 53: Network segmentation in cloud  
+- Day 54: Secure storage configurations  
+- Day 55: 🚧 Mini Project – Secure a cloud-hosted app
+
+---
+
+### **Week 12 – Cloud Security Advanced**
+- Day 56: CSPM tools overview  
+- Day 57: Cloud logging & monitoring  
+- Day 58: Automated compliance checks  
+- Day 59: Responding to cloud security incidents  
+- Day 60: 🚧 Mini Project – Cloud compliance pipeline
+
+---
+
+### **Week 13 – Threat Modeling**
+- Day 61: Introduction to threat modeling  
+- Day 62: STRIDE methodology  
+- Day 63: Integrating threat modeling into DevSecOps  
+- Day 64: Tool-assisted threat modeling  
+- Day 65: 🚧 Mini Project – Threat model a sample app
+
+---
+
+### **Week 14 – Incident Response in DevSecOps**
+- Day 66: Incident response lifecycle  
+- Day 67: Integrating IR into pipelines  
+- Day 68: Automated alerting & triage  
+- Day 69: Simulating security incidents  
+- Day 70: 🚧 Mini Project – Automated incident response workflow
+
+---
+
+### **Week 15 – Compliance & Governance**
+- Day 71: Security standards (ISO 27001, SOC 2, PCI-DSS)  
+- Day 72: Automating compliance checks  
+- Day 73: Security policy as code  
+- Day 74: Auditing pipelines  
+- Day 75: 🚧 Mini Project – Compliance-as-Code implementation
+
+---
+
+### **Week 16 – API Security**
+- Day 76: API security basics  
+- Day 77: OWASP API Top 10  
+- Day 78: API gateway security features  
+- Day 79: Automating API security testing  
+- Day 80: 🚧 Mini Project – Secure an API deployment
+
+---
+
+### **Week 17 – Secrets Management**
+- Day 81: Risks of hardcoded secrets  
+- Day 82: Vault & secret managers  
+- Day 83: Rotating secrets automatically  
+- Day 84: Secrets scanning in code  
+- Day 85: 🚧 Mini Project – Implement Vault in CI/CD
+
+---
+
+### **Week 18 – Advanced Monitoring & Detection**
+- Day 86: Security monitoring fundamentals  
+- Day 87: SIEM tools in DevSecOps  
+- Day 88: Detecting suspicious behavior in pipelines  
+- Day 89: Automated blocking on alerts  
+- Day 90: 🚧 Mini Project – Security detection pipeline
+
+---
+
+### **Week 19 – Advanced Container & K8s Security**
+- Day 91: Runtime container security  
+- Day 92: Admission controllers in K8s  
+- Day 93: K8s auditing & logging  
+- Day 94: Policy enforcement in K8s  
+- Day 95: 🚧 Mini Project – Enforce K8s security policies
+
+---
+
+### **Week 20 – Capstone Week**
+- Day 96: Plan a full DevSecOps pipeline  
+- Day 97: Build the pipeline  
+- Day 98: Deploy & test  
+- Day 99: Document security measures  
+- Day 100: 🚀 Publish & share
+
+---
+
+## 📌 Disclaimer
+This track is **strictly DevSecOps-focused**. For a general DevOps-only 100-day plan, see [DevOps-Only](DevOps-Only).
 
 ---
 
 ## 📌 How to Follow Along
 - 📅 New posts every **Monday–Friday**
-- 📍 Daily updates on [LinkedIn](#) & [X (Twitter)](#)
+- 📍 Daily updates on [LinkedIn](https://www.linkedin.com/in/iamdokoye) & [X (Twitter)](https://www.x.com/iamdokoye)
 - 🗂 Full write-ups and mini projects documented in this wiki
 - 💬 Join the conversation using **#100DaysOfDevSecOps** & **#100DaysOfDevOps**
