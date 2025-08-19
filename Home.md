@@ -36,7 +36,7 @@ Welcome to my **100 Days of DevSecOps Challenge**!
 ## 📂 Detailed Breakdown
 
 ### **Week 1 – DevSecOps Foundations**
-- Day 1: What is DevSecOps?  
+- [Day 1: What is DevSecOps?](Day-1)  
 - Day 2: DevOps vs DevSecOps  
 - Day 3: Security integration in CI/CD pipelines  
 - Day 4: Common DevSecOps tools overview  
