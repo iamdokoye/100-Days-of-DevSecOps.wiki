@@ -38,7 +38,7 @@ Welcome to my **100 Days of DevSecOps Challenge**!
 ### **Week 1 – DevSecOps Foundations**
 - [Day 1: What is DevSecOps?](https://github.com/iamdokoye/100-Days-of-DevSecOps/wiki/Day%E2%80%901)  
 - [Day 2: DevOps vs DevSecOps](https://github.com/iamdokoye/100-Days-of-DevSecOps/wiki/Day%E2%80%902)  
-- Day 3: Security integration in CI/CD pipelines  
+- [Day 3: Security integration in CI/CD pipelines](https://github.com/iamdokoye/100-Days-of-DevSecOps/wiki/Day%E2%80%903)  
 - Day 4: Common DevSecOps tools overview  
 - Day 5: 🚧 Mini Project – Secure a sample CI/CD pipeline
 
