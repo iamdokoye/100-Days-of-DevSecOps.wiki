@@ -73,10 +73,10 @@ This ensures **IaC scanning runs automatically on every pull request**.
 
 ## 📚 References
 
-* [[Checkov Documentation](https://www.checkov.io/5.Policy%20Index/all-policies.html)](https://www.checkov.io/5.Policy%20Index/all-policies.html)
-* [[tfsec – Terraform Security Scanner](https://aquasecurity.github.io/tfsec/)](https://aquasecurity.github.io/tfsec/)
-* [[Terrascan – IaC Security](https://runterrascan.io/)](https://runterrascan.io/)
-* [[KICS – Keeping Infrastructure as Code Secure](https://kics.io/)](https://kics.io/)
+* [Top 10 Iac Scanning Tools](https://spacelift.io/blog/iac-scanning-tools)
+* [Wiz - IaC Scanning](https://www.wiz.io/academy/iac-scanning)
+* [Terrascan – IaC Security](https://runterrascan.io/)
+* [SentinelOne – Iac Scanning](https://www.sentinelone.com/cybersecurity-101/cloud-security/infrastructure-as-code-iac-scanning/)
 
 ---
 
