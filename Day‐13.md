@@ -1,10 +1,4 @@
-Perfect — this will flow nicely from Day 12 (IaC scanning).
-For Day 13, we’ll cover Security Baselines in Terraform — how to define, enforce, and reuse them.
 
-
----
-
-📄 day-13.md
 
 # Day 13: Security Baselines in Terraform
 
