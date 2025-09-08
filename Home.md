@@ -45,20 +45,20 @@ Welcome to my **100 Days of DevSecOps Challenge**!
 ---
 
 ### **Week 2 – CI/CD Security**
-- Day 6: Secure code checkout & validation  
-- Day 7: Secrets management in pipelines  
-- Day 8: Dependency scanning  
-- Day 9: Pipeline access control  
+- [Day 6: Secure code checkout & validation](https://github.com/iamdokoye/100-Days-of-DevSecOps/wiki/Day%E2%80%906)
+- [Day 7: Secrets management in pipelines](https://github.com/iamdokoye/100-Days-of-DevSecOps/wiki/Day%E2%80%907)
+- [Day 8: Dependency scanning](https://github.com/iamdokoye/100-Days-of-DevSecOps/wiki/Day%E2%80%908)
+- [Day 9: Pipeline access control](https://github.com/iamdokoye/100-Days-of-DevSecOps/wiki/Day%E2%80%909)
 - Day 10: 🚧 Mini Project – Harden an existing CI/CD workflow
 
 ---
 
 ### **Week 3 – Infrastructure as Code Security**
-- Day 11: Risks in IaC  
-- Day 12: Scanning IaC templates  
-- Day 13: Security baselines in Terraform  
-- Day 14: Integrating IaC scanning into pipelines  
-- Day 15: 🚧 Mini Project – Deploy secure cloud infra with Terraform
+- [Day 11: Risks in IaC](https://github.com/iamdokoye/100-Days-of-DevSecOps/wiki/Day%E2%80%9011)
+- [Day 12: Scanning IaC templates](https://github.com/iamdokoye/100-Days-of-DevSecOps/wiki/Day%E2%80%9012)
+- [Day 13: Security baselines in Terraform](https://github.com/iamdokoye/100-Days-of-DevSecOps/wiki/Day%E2%80%9013)
+- [Day 14: Integrating IaC scanning into pipelines](https://github.com/iamdokoye/100-Days-of-DevSecOps/wiki/Day%E2%80%9014)
+- [Day 15: 🚧 Mini Project – Deploy secure cloud infra with Terraform](https://github.com/iamdokoye/100-Days-of-DevSecOps/wiki/Day%E2%80%9015)
 
 ---
 
